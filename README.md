@@ -87,76 +87,8 @@
 <p align="center">
   <img
     src="https://github-readme-streak-stats.herokuapp.com?user=mr-mohan216&amp;theme=transparent&amp;hide_border=true&amp;ring=FFD700&amp;fire=C8102E&amp;currStreakLabel=FFD700&amp;sideLabels=C8102E&amp;currStreakNum=FFD700&amp;sideNums=C8102E&amp;dates=00D9FF"
-    alt="GitHub contribution streak"
   />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=mr-mohan216&amp;bg_color=00000000&amp;color=FFD700&amp;line=C8102E&amp;point=00D9FF&amp;area=true&amp;area_color=7F1D1D&amp;hide_border=true"
-    width="96%"
-    alt="GitHub activity graph"
-  />
-</p>
-
----
-
-<h2 align="center">Contribution Snake</h2>
-
-<!-- GitHub Action: save the workflow below as .github/workflows/snake.yml -->
-
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/mr-mohan216/mr-mohan216/output/github-contribution-grid-snake-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/mr-mohan216/mr-mohan216/output/github-contribution-grid-snake.svg"
-    />
-    <img
-      alt="Animated GitHub contribution snake"
-      src="https://raw.githubusercontent.com/mr-mohan216/mr-mohan216/output/github-contribution-grid-snake.svg"
-      width="100%"
-    />
-  </picture>
-</p>
-<!--
-GitHub Action workflow: .github/workflows/snake.yml
-Snake colors use the custom color options supported by Platane/snk:
-https://github.com/Platane/snk
-
-name: Generate contribution snake
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Generate snake animation
-        uses: Platane/snk@v3
-        with:
-          github_user_name: mr-mohan216
-          outputs: |
-            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=%23FFD700&color_dots=%23E8E8E8,%23FFCBA4,%23FF8A65,%23C8102E,%23FFD700
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23FFD700&color_dots=%2321262D,%237F1D1D,%23B22222,%23C8102E,%23FFD700
-      - name: Publish animation
-        uses: crazy-max/ghaction-github-pages@v3.1.0
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
--->
-
+</p> 
 ---
 
 <h2 align="center">Connect With Me</h2>
