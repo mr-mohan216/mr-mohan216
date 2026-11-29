@@ -2,15 +2,15 @@
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,100:EF93C4&height=190&section=header&fontColor=FFFFFF&animation=fadeIn"
+      srcset="https://capsule-render.vercel.app/api?type=waving&color=0:C8102E,100:FFD700&height=190&section=header&fontColor=FFFFFF&animation=fadeIn"
     />
     <source
       media="(prefers-color-scheme: light)"
-      srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,100:EF93C4&height=190&section=header&fontColor=303030&animation=fadeIn"
+      srcset="https://capsule-render.vercel.app/api?type=waving&color=0:B22222,100:FFD700&height=190&section=header&fontColor=FFFFFF&animation=fadeIn"
     />
     <img
-      alt="Pink gradient profile banner"
-      src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,100:FF69B4&height=190&section=header&animation=fadeIn"
+      alt="Iron Man red and gold profile banner"
+      src="https://capsule-render.vercel.app/api?type=waving&color=0:C8102E,100:FFD700&height=190&section=header&animation=fadeIn"
       width="100%"
     />
   </picture>
@@ -21,7 +21,7 @@
 <p align="center">
   <a href="https://git.io/typing-svg">
     <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=800&color=EF93C4&center=true&vCenter=true&width=720&lines=M.Sc.+IT+Student;Web+Development;Cybersecurity;Full+Stack+Development;Learning+Python"
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=800&color=C8102E&center=true&vCenter=true&width=720&lines=M.Sc.+IT+Student;Web+Development;Cybersecurity;Full+Stack+Development;Learning+Python"
       alt="M.Sc. IT student interested in web development, cybersecurity, and full stack development"
     />
   </a>
@@ -29,12 +29,12 @@
 
 <p align="center">
   <a href="https://github.com/mr-mohan216">
-    <img src="https://img.shields.io/github/followers/mr-mohan216?label=Followers&style=flat-square&color=EF93C4&labelColor=24292f" alt="GitHub followers" />
+    <img src="https://img.shields.io/github/followers/mr-mohan216?label=Followers&style=flat-square&color=C8102E&labelColor=16181d" alt="GitHub followers" />
   </a>
   <a href="https://github.com/mr-mohan216?tab=repositories">
-    <img src="https://img.shields.io/github/stars/mr-mohan216?label=Stars&style=flat-square&color=F8BBD0&labelColor=24292f" alt="GitHub stars" />
+    <img src="https://img.shields.io/github/stars/mr-mohan216?label=Stars&style=flat-square&color=FFD700&labelColor=16181d" alt="GitHub stars" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=mr-mohan216&label=Profile%20Views&style=flat-square&color=FF69B4" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=mr-mohan216&label=Profile%20Views&style=flat-square&color=B22222" alt="Profile views" />
 </p>
 
 ---
@@ -77,7 +77,7 @@
     alt="Python, HTML, and CSS"
   />
   <br />
-  <img src="https://img.shields.io/badge/SQL-Database%20Language-EF93C4?style=flat-square&labelColor=24292f" alt="SQL" />
+  <img src="https://img.shields.io/badge/SQL-Database%20Language-FFD700?style=flat-square&labelColor=16181d" alt="SQL" />
 </p>
 
 ---
@@ -86,14 +86,14 @@
 
 <p align="center">
   <img
-    src="https://github-readme-streak-stats.herokuapp.com?user=mr-mohan216&amp;theme=transparent&amp;hide_border=true&amp;ring=EF93C4&amp;fire=FF69B4&amp;currStreakLabel=EF93C4&amp;sideLabels=F8BBD0&amp;currStreakNum=FF69B4&amp;sideNums=EF93C4&amp;dates=9B8290"
+    src="https://github-readme-streak-stats.herokuapp.com?user=mr-mohan216&amp;theme=transparent&amp;hide_border=true&amp;ring=FFD700&amp;fire=C8102E&amp;currStreakLabel=FFD700&amp;sideLabels=C8102E&amp;currStreakNum=FFD700&amp;sideNums=C8102E&amp;dates=00D9FF"
     alt="GitHub contribution streak"
   />
 </p>
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=mr-mohan216&amp;bg_color=00000000&amp;color=EF93C4&amp;line=FF69B4&amp;point=F8BBD0&amp;area=true&amp;area_color=EF93C4&amp;hide_border=true"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=mr-mohan216&amp;bg_color=00000000&amp;color=FFD700&amp;line=C8102E&amp;point=00D9FF&amp;area=true&amp;area_color=7F1D1D&amp;hide_border=true"
     width="96%"
     alt="GitHub activity graph"
   />
@@ -125,6 +125,8 @@
 
 <!--
 GitHub Action workflow: .github/workflows/snake.yml
+Snake colors use the custom color options supported by Platane/snk:
+https://github.com/Platane/snk
 
 name: Generate contribution snake
 
@@ -145,8 +147,8 @@ jobs:
         with:
           github_user_name: mr-mohan216
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=%23FFD700&color_dots=%23E8E8E8,%23FFCBA4,%23FF8A65,%23C8102E,%23FFD700
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23FFD700&color_dots=%2321262D,%237F1D1D,%23B22222,%23C8102E,%23FFD700
 
       - name: Publish animation
         uses: crazy-max/ghaction-github-pages@v3.1.0
@@ -162,25 +164,28 @@ jobs:
 <h2 align="center">Connect With Me</h2>
 
 <p align="center">
+  <a href="https://mrmohan-resume.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-FFD700?style=for-the-badge&logo=netlify&logoColor=16181d&labelColor=C8102E" alt="Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/mohankumar-c-59a474358/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-C8102E?style=for-the-badge&logo=linkedin&logoColor=FFD700&labelColor=16181d" alt="LinkedIn" />
   </a>
   <a href="https://www.instagram.com/maarimuthu_18/">
-    <img src="https://img.shields.io/badge/Instagram-Follow-FF69B4?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-Follow-FFD700?style=for-the-badge&logo=instagram&logoColor=white&labelColor=B22222" alt="Instagram" />
   </a>
   <a href="mailto:akmohantvsl@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Say%20Hello-F8BBD0?style=for-the-badge&logo=gmail&logoColor=24292f" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Say%20Hello-C8102E?style=for-the-badge&logo=gmail&logoColor=FFD700&labelColor=16181d" alt="Email" />
   </a>
 </p>
 
 <p align="center">
-  <sub>Thanks for stopping by — have a Great Day ahead</sub>
+  <sub>Thanks for stopping by — have a great day ahead! ✨</sub>
 </p>
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,100:EF93C4&height=120&section=footer"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:C8102E,100:FFD700&height=120&section=footer"
     width="100%"
-    alt="Pink waving footer"
+    alt="Iron Man red and gold waving footer"
   />
 </p>
