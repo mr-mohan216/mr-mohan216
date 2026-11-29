@@ -122,7 +122,6 @@
     />
   </picture>
 </p>
-
 <!--
 GitHub Action workflow: .github/workflows/snake.yml
 Snake colors use the custom color options supported by Platane/snk:
@@ -149,7 +148,6 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=%23FFD700&color_dots=%23E8E8E8,%23FFCBA4,%23FF8A65,%23C8102E,%23FFD700
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23FFD700&color_dots=%2321262D,%237F1D1D,%23B22222,%23C8102E,%23FFD700
-
       - name: Publish animation
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
