@@ -16,7 +16,7 @@
   </picture>
 </p>
 
-<h1 align="center">Hey there, I'm Mohankumar C 👋</h1>
+<h1 align="center">Hey there, I'm Mohankumar C</h1>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
@@ -39,7 +39,7 @@
 
 ---
 
-<h2 align="center">🌸 About Me</h2>
+<h2 align="center">About Me</h2>
 
 <table align="center" width="100%">
   <tr>
@@ -69,7 +69,7 @@
 
 ---
 
-<h2 align="center">🛠️ Tech Stack</h2>
+<h2 align="center">Tech Stack</h2>
 
 <p align="center">
   <img
@@ -82,7 +82,7 @@
 
 ---
 
-<h2 align="center">📈 GitHub Activity</h2>
+<h2 align="center">GitHub Activity</h2>
 
 <p align="center">
   <img
@@ -101,7 +101,7 @@
 
 ---
 
-<h2 align="center">🐍 Contribution Snake</h2>
+<h2 align="center">Contribution Snake</h2>
 
 <!-- GitHub Action: save the workflow below as .github/workflows/snake.yml -->
 
@@ -159,7 +159,7 @@ jobs:
 
 ---
 
-<h2 align="center">💌 Connect With Me</h2>
+<h2 align="center">Connect With Me</h2>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mohankumar-c-59a474358/">
@@ -174,7 +174,7 @@ jobs:
 </p>
 
 <p align="center">
-  <sub>Thanks for stopping by — have a lovely day! 💗</sub>
+  <sub>Thanks for stopping by — have a Great Day ahead</sub>
 </p>
 
 <p align="center">
